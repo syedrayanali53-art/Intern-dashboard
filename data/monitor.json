@@ -261083,7 +261083,9 @@
       "at": "2026-11-28T20:00:44+00:00",
       "company": "Amazon",
       "company_id": "s007",
-      "url": "https://www.amazon.jobs/en/search?base_query=internship"
+      "url": "https://www.amazon.jobs/en/search?base_query=internship",
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "9eb07f1c5ecde6cbd081c98e",
@@ -261091,7 +261093,9 @@
       "at": "2026-11-28T20:00:44+00:00",
       "company": "Asurion",
       "company_id": "s015",
-      "url": "https://careers.asurion.com/us/en"
+      "url": "https://careers.asurion.com/us/en",
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "3a5a78652e58b39720c2ddfe",
@@ -261099,7 +261103,9 @@
       "at": "2026-11-28T20:00:44+00:00",
       "company": "CVS Health",
       "company_id": "s035",
-      "url": "https://jobs.cvshealth.com/us/en"
+      "url": "https://jobs.cvshealth.com/us/en",
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "34c174ff8c745957cf7da2ac",
@@ -261107,7 +261113,9 @@
       "at": "2026-11-28T20:00:44+00:00",
       "company": "FanDuel",
       "company_id": "s038",
-      "url": "https://www.fanduel.careers/future-teammates/early-careers"
+      "url": "https://www.fanduel.careers/future-teammates/early-careers",
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "74be677e801b424e95258d07",
@@ -261115,7 +261123,9 @@
       "at": "2026-11-28T20:00:44+00:00",
       "company": "Freddie Mac",
       "company_id": "s042",
-      "url": "https://careers.freddiemac.com/us/en/c/technology-jobs?from=30&s=1"
+      "url": "https://careers.freddiemac.com/us/en/c/technology-jobs?from=30&s=1",
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "ac3a4ebf516d71f0dcce132b",
@@ -261123,7 +261133,9 @@
       "at": "2026-11-28T20:00:44+00:00",
       "company": "Gartner",
       "company_id": "s073",
-      "url": "https://jobs.gartner.com/jobs?pagesize=20&search=%22internships%22"
+      "url": "https://jobs.gartner.com/jobs?pagesize=20&search=%22internships%22",
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "4f46b90752916c30419d4eb1",
@@ -261131,7 +261143,9 @@
       "at": "2026-11-28T20:00:44+00:00",
       "company": "Mythics",
       "company_id": "s075",
-      "url": "https://external-mythics.icims.com/jobs/search?searchCategory=19787&ss=1"
+      "url": "https://external-mythics.icims.com/jobs/search?searchCategory=19787&ss=1",
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "f569d2222f2b0b1cf088a876",
@@ -261139,7 +261153,9 @@
       "at": "2026-11-28T20:00:44+00:00",
       "company": "Vanguard",
       "company_id": "s099",
-      "url": "https://www.vanguardjobs.com/job-search-results?level%5B%5D=Students"
+      "url": "https://www.vanguardjobs.com/job-search-results?level%5B%5D=Students",
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "8d2ded2c9ed3d5d80bbacbf8",
@@ -261147,7 +261163,9 @@
       "at": "2026-11-28T20:00:44+00:00",
       "company": "Microsoft",
       "company_id": "s108",
-      "url": "https://jobs.careers.microsoft.com/global/en/search?flt=true&l=en_us&lc=United+States&o=Relevance&pg=1&pgSz=20&q=internships"
+      "url": "https://jobs.careers.microsoft.com/global/en/search?flt=true&l=en_us&lc=United+States&o=Relevance&pg=1&pgSz=20&q=internships",
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "818e1d20570d36fa61cdfb6a",
@@ -261155,7 +261173,9 @@
       "at": "2026-11-28T20:00:44+00:00",
       "company": "SPS Consulting",
       "company_id": "s118",
-      "url": "https://spsconsult.com"
+      "url": "https://spsconsult.com",
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "7a1159459f14d25e45ad1faf",
@@ -261163,7 +261183,9 @@
       "at": "2026-11-28T20:00:44+00:00",
       "company": "UPS",
       "company_id": "s121",
-      "url": "https://www.jobs-ups.com/us/en/search-results?keywords=intern"
+      "url": "https://www.jobs-ups.com/us/en/search-results?keywords=intern",
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "bb8dbc13320e36eb6c9a7234",
@@ -261175,7 +261197,9 @@
       "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Brussels/Internship---Management-Consulting-Intern--Song-Services---As-of-February-2027_R00357681",
       "locations": [],
       "company_id": "s004",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "0f45635f20bb938197ababef",
@@ -261189,7 +261213,9 @@
         "Bossier City, LA"
       ],
       "company_id": "s074",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "03eb6728311aa1e7ea52567c",
@@ -261203,7 +261229,9 @@
         "Montreal, Canada"
       ],
       "company_id": "s007",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "54a2476c9b268191b225b5ae",
@@ -261215,7 +261243,9 @@
       "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Amsterdam/Internship---Digital-Product-Strategy_R00366491",
       "locations": [],
       "company_id": "s004",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "a0f3b56ee1f47aea84f35d59",
@@ -261229,7 +261259,9 @@
         "Boise, ID"
       ],
       "company_id": "s107",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "69f61feacae1842425a85539",
@@ -261243,7 +261275,9 @@
         "Toronto, Canada"
       ],
       "company_id": "s007",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     },
     {
       "id": "636ba33845426da9abac99e4",
@@ -261255,7 +261289,9 @@
       "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Amsterdam/Technology-Resources-Thesis-Internship_R00362744",
       "locations": [],
       "company_id": "s004",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-11-28T20:00:50+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/73"
     }
   ],
   "version": 1,
