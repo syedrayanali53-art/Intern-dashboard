@@ -261356,7 +261356,9 @@
       "at": "2026-11-29T20:31:07+00:00",
       "company": "Amazon",
       "company_id": "s007",
-      "url": "https://www.amazon.jobs/en/search?base_query=internship"
+      "url": "https://www.amazon.jobs/en/search?base_query=internship",
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "d88c892b82af28fc3e77f474",
@@ -261364,7 +261366,9 @@
       "at": "2026-11-29T20:31:07+00:00",
       "company": "Asurion",
       "company_id": "s015",
-      "url": "https://careers.asurion.com/us/en"
+      "url": "https://careers.asurion.com/us/en",
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "3862a20adceda3ba97f25b36",
@@ -261372,7 +261376,9 @@
       "at": "2026-11-29T20:31:07+00:00",
       "company": "CVS Health",
       "company_id": "s035",
-      "url": "https://jobs.cvshealth.com/us/en"
+      "url": "https://jobs.cvshealth.com/us/en",
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "7c14e3259dfc0617265f32b7",
@@ -261380,7 +261386,9 @@
       "at": "2026-11-29T20:31:07+00:00",
       "company": "Freddie Mac",
       "company_id": "s042",
-      "url": "https://careers.freddiemac.com/us/en/c/technology-jobs?from=30&s=1"
+      "url": "https://careers.freddiemac.com/us/en/c/technology-jobs?from=30&s=1",
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "53ad8897518c73ca8059b5ce",
@@ -261388,7 +261396,9 @@
       "at": "2026-11-29T20:31:07+00:00",
       "company": "Gartner",
       "company_id": "s073",
-      "url": "https://jobs.gartner.com/jobs?pagesize=20&search=%22internships%22"
+      "url": "https://jobs.gartner.com/jobs?pagesize=20&search=%22internships%22",
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "fcf5735d178f160e1dcae7f7",
@@ -261396,7 +261406,9 @@
       "at": "2026-11-29T20:31:07+00:00",
       "company": "Mythics",
       "company_id": "s075",
-      "url": "https://external-mythics.icims.com/jobs/search?searchCategory=19787&ss=1"
+      "url": "https://external-mythics.icims.com/jobs/search?searchCategory=19787&ss=1",
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "5357bf36e34f63e710270748",
@@ -261404,7 +261416,9 @@
       "at": "2026-11-29T20:31:07+00:00",
       "company": "Splunk",
       "company_id": "s093",
-      "url": "https://www.splunk.com/en_us/careers/search-jobs.html?page=1&type=Intern"
+      "url": "https://www.splunk.com/en_us/careers/search-jobs.html?page=1&type=Intern",
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "1ded9e48a5cc8ab0e96f0a0b",
@@ -261412,7 +261426,9 @@
       "at": "2026-11-29T20:31:07+00:00",
       "company": "Vanguard",
       "company_id": "s099",
-      "url": "https://www.vanguardjobs.com/job-search-results?level%5B%5D=Students"
+      "url": "https://www.vanguardjobs.com/job-search-results?level%5B%5D=Students",
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "6023ddc4413662601bb4ef9c",
@@ -261420,7 +261436,9 @@
       "at": "2026-11-29T20:31:07+00:00",
       "company": "Maximus",
       "company_id": "s106",
-      "url": "https://maximus.avature.net/careers/SearchJobs/intern?folderOffset=24&folderRecordsPerPage=6&listFilterMode=1"
+      "url": "https://maximus.avature.net/careers/SearchJobs/intern?folderOffset=24&folderRecordsPerPage=6&listFilterMode=1",
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "2a3187fd7bcc964c468c47e3",
@@ -261428,7 +261446,9 @@
       "at": "2026-11-29T20:31:07+00:00",
       "company": "Microsoft",
       "company_id": "s108",
-      "url": "https://jobs.careers.microsoft.com/global/en/search?flt=true&l=en_us&lc=United+States&o=Relevance&pg=1&pgSz=20&q=internships"
+      "url": "https://jobs.careers.microsoft.com/global/en/search?flt=true&l=en_us&lc=United+States&o=Relevance&pg=1&pgSz=20&q=internships",
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "edaa7c6b47f4b62dc2ea8251",
@@ -261436,7 +261456,9 @@
       "at": "2026-11-29T20:31:07+00:00",
       "company": "SPS Consulting",
       "company_id": "s118",
-      "url": "https://spsconsult.com"
+      "url": "https://spsconsult.com",
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "fe3b5752a0c1365def1d0c7b",
@@ -261450,7 +261472,9 @@
         "US - UPS CORPORATE OFFICES (GACOR)"
       ],
       "company_id": "s121",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "b40c86c6cd7f3e9ddd0ee859",
@@ -261464,7 +261488,9 @@
         "US - MIDDLEBURG HEIGHTS (OHMID)"
       ],
       "company_id": "s121",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "192403f132f54e7396c073ad",
@@ -261476,7 +261502,9 @@
       "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Amsterdam/Internship--Digital-Business---Commerce_R00366798",
       "locations": [],
       "company_id": "s004",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     },
     {
       "id": "f118fead93b4435e9e1ab783",
@@ -261490,7 +261518,9 @@
         "US - UPS CORPORATE OFFICES (GACOR)"
       ],
       "company_id": "s121",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-11-29T20:31:17+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/74"
     }
   ],
   "version": 1,
