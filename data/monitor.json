@@ -308082,7 +308082,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "Amazon",
       "company_id": "s007",
-      "url": "https://www.amazon.jobs/en/search?base_query=internship"
+      "url": "https://www.amazon.jobs/en/search?base_query=internship",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "69b949f0550bdd891f138113",
@@ -308090,7 +308092,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "Asurion",
       "company_id": "s015",
-      "url": "https://careers.asurion.com/us/en"
+      "url": "https://careers.asurion.com/us/en",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "07303b5d4caf521daccf9404",
@@ -308098,7 +308102,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "CVS Health",
       "company_id": "s035",
-      "url": "https://jobs.cvshealth.com/us/en"
+      "url": "https://jobs.cvshealth.com/us/en",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "ea3c431a777a99e7a6d19ed2",
@@ -308106,7 +308112,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "Freddie Mac",
       "company_id": "s042",
-      "url": "https://careers.freddiemac.com/us/en/c/technology-jobs?from=30&s=1"
+      "url": "https://careers.freddiemac.com/us/en/c/technology-jobs?from=30&s=1",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "cfb5285fa27555b0a9dbb2f8",
@@ -308114,7 +308122,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "Intellias",
       "company_id": "s059",
-      "url": "https://career.intellias.com"
+      "url": "https://career.intellias.com",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "8fc8ff40022142aedfa4007c",
@@ -308122,7 +308132,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "Gartner",
       "company_id": "s073",
-      "url": "https://jobs.gartner.com/jobs?pagesize=20&search=%22internships%22"
+      "url": "https://jobs.gartner.com/jobs?pagesize=20&search=%22internships%22",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "9daa48113fef0ebe5d910941",
@@ -308130,7 +308142,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "Splunk",
       "company_id": "s093",
-      "url": "https://www.splunk.com/en_us/careers/search-jobs.html?page=1&type=Intern"
+      "url": "https://www.splunk.com/en_us/careers/search-jobs.html?page=1&type=Intern",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "4d7311e3abcac686248338d9",
@@ -308138,7 +308152,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "Vanguard",
       "company_id": "s099",
-      "url": "https://www.vanguardjobs.com/job-search-results?level%5B%5D=Students"
+      "url": "https://www.vanguardjobs.com/job-search-results?level%5B%5D=Students",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "b930d48a121c6b661bedb156",
@@ -308146,7 +308162,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "Leidos",
       "company_id": "s104",
-      "url": "https://careers.leidos.com/pages/intern-jobs?ns_landing_page_jobs=%2Fsearch%2Fjob-level%2Fintern%2Fjobs%2Fin%2Fcountry%2Funited-states%3Fns_landing_page%3D1"
+      "url": "https://careers.leidos.com/pages/intern-jobs?ns_landing_page_jobs=%2Fsearch%2Fjob-level%2Fintern%2Fjobs%2Fin%2Fcountry%2Funited-states%3Fns_landing_page%3D1",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "32f38d371365bc680a6d1f87",
@@ -308154,7 +308172,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "Maximus",
       "company_id": "s106",
-      "url": "https://maximus.avature.net/careers/SearchJobs/intern?folderOffset=24&folderRecordsPerPage=6&listFilterMode=1"
+      "url": "https://maximus.avature.net/careers/SearchJobs/intern?folderOffset=24&folderRecordsPerPage=6&listFilterMode=1",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "2f9e7ce718d842275294e4b2",
@@ -308162,7 +308182,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "Microsoft",
       "company_id": "s108",
-      "url": "https://jobs.careers.microsoft.com/global/en/search?flt=true&l=en_us&lc=United+States&o=Relevance&pg=1&pgSz=20&q=internships"
+      "url": "https://jobs.careers.microsoft.com/global/en/search?flt=true&l=en_us&lc=United+States&o=Relevance&pg=1&pgSz=20&q=internships",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "b231b00867aa0c6dfd9b0343",
@@ -308170,7 +308192,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "SAP",
       "company_id": "s116",
-      "url": "https://jobs.sap.com/search?createNewAlert=false&optionsFacetsDD_country=US&optionsFacetsDD_customfield3=Student"
+      "url": "https://jobs.sap.com/search?createNewAlert=false&optionsFacetsDD_country=US&optionsFacetsDD_customfield3=Student",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "c399cb76cbf60bd8662b457a",
@@ -308178,7 +308202,9 @@
       "at": "2026-12-20T17:21:14+00:00",
       "company": "SPS Consulting",
       "company_id": "s118",
-      "url": "https://spsconsult.com"
+      "url": "https://spsconsult.com",
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "bd27c846d9ab945e62cea3fc",
@@ -308203,7 +308229,9 @@
         "Grandview Heights, OH"
       ],
       "company_id": "s061",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "7b6848435acbe0dc94c1d85a",
@@ -308217,7 +308245,9 @@
         "Remote, US"
       ],
       "company_id": "s104",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "38a87b6946893c9bdeae45d2",
@@ -308231,7 +308261,9 @@
         "6314 Remote/Teleworker US"
       ],
       "company_id": "s104",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "495094c9a2f5c8a011f04018",
@@ -308245,7 +308277,9 @@
         "Odenton, MD"
       ],
       "company_id": "s104",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "6cf5012b4d3a8fe2a7d0a997",
@@ -308259,7 +308293,9 @@
         "Camp Springs, MD"
       ],
       "company_id": "s104",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "216bb043ab04babcff77f749",
@@ -308273,7 +308309,9 @@
         "6314 Remote/Teleworker US"
       ],
       "company_id": "s104",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "040a4fcc41e92d5e3c1e2e02",
@@ -308287,7 +308325,9 @@
         "6314 Remote/Teleworker US"
       ],
       "company_id": "s104",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "8b477f88edc62bb1ddff9ae5",
@@ -308303,7 +308343,9 @@
         "Atlanta, GA"
       ],
       "company_id": "s061",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     },
     {
       "id": "91caef60f85dde178782ba53",
@@ -308317,7 +308359,9 @@
         "Huntsville, AL"
       ],
       "company_id": "s104",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-20T17:21:22+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/94"
     }
   ],
   "version": 1,
