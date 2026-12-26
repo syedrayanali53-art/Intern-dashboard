@@ -318144,7 +318144,9 @@
       "at": "2026-12-26T17:42:08+00:00",
       "company": "Amazon",
       "company_id": "s007",
-      "url": "https://www.amazon.jobs/en/search?base_query=internship"
+      "url": "https://www.amazon.jobs/en/search?base_query=internship",
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "894f9fa24a5797f61cd854b2",
@@ -318152,7 +318154,9 @@
       "at": "2026-12-26T17:42:08+00:00",
       "company": "Asurion",
       "company_id": "s015",
-      "url": "https://careers.asurion.com/us/en"
+      "url": "https://careers.asurion.com/us/en",
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "c645db74d0c6b9fe639985e5",
@@ -318160,7 +318164,9 @@
       "at": "2026-12-26T17:42:08+00:00",
       "company": "CVS Health",
       "company_id": "s035",
-      "url": "https://jobs.cvshealth.com/us/en"
+      "url": "https://jobs.cvshealth.com/us/en",
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "2d675e8f74cab265e872dfe2",
@@ -318168,7 +318174,9 @@
       "at": "2026-12-26T17:42:08+00:00",
       "company": "FanDuel",
       "company_id": "s038",
-      "url": "https://www.fanduel.careers/future-teammates/early-careers"
+      "url": "https://www.fanduel.careers/future-teammates/early-careers",
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "5d02dae33258116a29cc9cd3",
@@ -318176,7 +318184,9 @@
       "at": "2026-12-26T17:42:08+00:00",
       "company": "Freddie Mac",
       "company_id": "s042",
-      "url": "https://careers.freddiemac.com/us/en/c/technology-jobs?from=30&s=1"
+      "url": "https://careers.freddiemac.com/us/en/c/technology-jobs?from=30&s=1",
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "9e5477aede0826437f5e9ea9",
@@ -318184,7 +318194,9 @@
       "at": "2026-12-26T17:42:08+00:00",
       "company": "Gartner",
       "company_id": "s073",
-      "url": "https://jobs.gartner.com/jobs?pagesize=20&search=%22internships%22"
+      "url": "https://jobs.gartner.com/jobs?pagesize=20&search=%22internships%22",
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "125bf37aff91d61084fe84d4",
@@ -318192,7 +318204,9 @@
       "at": "2026-12-26T17:42:08+00:00",
       "company": "Splunk",
       "company_id": "s093",
-      "url": "https://www.splunk.com/en_us/careers/search-jobs.html?page=1&type=Intern"
+      "url": "https://www.splunk.com/en_us/careers/search-jobs.html?page=1&type=Intern",
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "538128b2d5c9522bbf279f15",
@@ -318200,7 +318214,9 @@
       "at": "2026-12-26T17:42:08+00:00",
       "company": "Vanguard",
       "company_id": "s099",
-      "url": "https://www.vanguardjobs.com/job-search-results?level%5B%5D=Students"
+      "url": "https://www.vanguardjobs.com/job-search-results?level%5B%5D=Students",
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "5eee8dce3f5ba115aaea4233",
@@ -318208,7 +318224,9 @@
       "at": "2026-12-26T17:42:08+00:00",
       "company": "Maximus",
       "company_id": "s106",
-      "url": "https://maximus.avature.net/careers/SearchJobs/intern?folderOffset=24&folderRecordsPerPage=6&listFilterMode=1"
+      "url": "https://maximus.avature.net/careers/SearchJobs/intern?folderOffset=24&folderRecordsPerPage=6&listFilterMode=1",
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "c3f8a6426878f25b97f63099",
@@ -318216,7 +318234,9 @@
       "at": "2026-12-26T17:42:08+00:00",
       "company": "Microsoft",
       "company_id": "s108",
-      "url": "https://jobs.careers.microsoft.com/global/en/search?flt=true&l=en_us&lc=United+States&o=Relevance&pg=1&pgSz=20&q=internships"
+      "url": "https://jobs.careers.microsoft.com/global/en/search?flt=true&l=en_us&lc=United+States&o=Relevance&pg=1&pgSz=20&q=internships",
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "9e9334a0831c1acfebdf6210",
@@ -318224,7 +318244,9 @@
       "at": "2026-12-26T17:42:08+00:00",
       "company": "SPS Consulting",
       "company_id": "s118",
-      "url": "https://spsconsult.com"
+      "url": "https://spsconsult.com",
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "bd8f1747ac4c5ccce8b9a801",
@@ -318232,7 +318254,9 @@
       "at": "2026-12-26T17:42:08+00:00",
       "company": "UPS",
       "company_id": "s121",
-      "url": "https://www.jobs-ups.com/us/en/search-results?keywords=intern"
+      "url": "https://www.jobs-ups.com/us/en/search-results?keywords=intern",
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "a2d4d431088b10886cca0514",
@@ -318246,7 +318270,9 @@
         "El Segundo, CA"
       ],
       "company_id": "s026",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "ae4d6427c4fe3a06b797662f",
@@ -318260,7 +318286,9 @@
         "Rome, NY"
       ],
       "company_id": "s026",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "81b2acb8110b46be07e71204",
@@ -318274,7 +318302,9 @@
         "Reston, VA"
       ],
       "company_id": "s063",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "f01df8f416f7a09d2a9bb768",
@@ -318286,7 +318316,9 @@
       "url": "https://careers.leidos.com/job/richmond/technical-intern/46819/104349240976",
       "locations": [],
       "company_id": "s104",
-      "verified": false
+      "verified": false,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "dc011ce8116e99ad1d28c040",
@@ -318300,7 +318332,9 @@
         "Honolulu, HI"
       ],
       "company_id": "s026",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "543eb6d3ca239fa984adb681",
@@ -318315,7 +318349,9 @@
         "Toronto, Canada"
       ],
       "company_id": "s044",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "f4f26e99753360060d068f07",
@@ -318329,7 +318365,9 @@
         "Honolulu, HI"
       ],
       "company_id": "s026",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "73c60076d5b4aec0874e30eb",
@@ -318343,7 +318381,9 @@
         "Montreal, Canada"
       ],
       "company_id": "s044",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "76c2fce937fa2b59cef947e0",
@@ -318357,7 +318397,9 @@
         "Montreal, Canada"
       ],
       "company_id": "s044",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "8f48969b3980bb38134399a6",
@@ -318371,7 +318413,9 @@
         "3 Locations"
       ],
       "company_id": "s063",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "dbfbcaf6092502cb52c69e3b",
@@ -318385,7 +318429,9 @@
         "Toronto, Canada"
       ],
       "company_id": "s044",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "3d53c56267964560c50580c9",
@@ -318399,7 +318445,9 @@
         "Rome, NY"
       ],
       "company_id": "s026",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "6a3714220171a2c1d6c0ae70",
@@ -318413,7 +318461,9 @@
         "McLean, VA"
       ],
       "company_id": "s026",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     },
     {
       "id": "2d93d1680ac781fa7e7b18ba",
@@ -318427,7 +318477,9 @@
         "Toronto, Canada"
       ],
       "company_id": "s044",
-      "verified": true
+      "verified": true,
+      "sent_at": "2026-12-26T17:42:15+00:00",
+      "issue_url": "https://github.com/syedrayanali53-art/Intern-dashboard/issues/100"
     }
   ],
   "version": 1,
